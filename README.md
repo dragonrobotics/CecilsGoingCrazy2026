@@ -1,6 +1,6 @@
 # Cecil is crazy
 
-The 2026 version of the code created for Jerry 2, Team 5002's test tank drive robot.
+The 2026 version of the code created for Jerry 3 - Electric Boogalee, Team 5002's test tank drive robot.
 
 By amathew4538 and cecilj08-ux.
 
